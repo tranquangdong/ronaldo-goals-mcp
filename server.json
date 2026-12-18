@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.ronaldogoalstotal/ronaldo-goals",
+  "title": "Ronaldo Goals Total",
+  "description": "Live Cristiano Ronaldo career goal count: every goal, next match, 1000th-goal projection, vs Messi.",
+  "version": "1.0.0",
+  "websiteUrl": "https://ronaldogoalstotal.com/mcp/",
+  "repository": {
+    "url": "https://github.com/tranquangdong/ronaldo-goals-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://ronaldogoalstotal.com/mcp"
+    }
+  ]
+}
